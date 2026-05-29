@@ -1,0 +1,19 @@
+
+   INFO  Server running on [http://127.0.0.1:8000].  
+
+  Press Ctrl+C to stop the server
+
+  2026-05-29 09:20:37 /api/work-entries .......................... ~ 500.66ms
+  2026-05-29 09:20:37 /api/work-types ............................ ~ 501.18ms
+  2026-05-29 09:20:38 /api/work-entries ............................ ~ 0.27ms
+  2026-05-29 09:20:38 /api/work-types .............................. ~ 0.03ms
+  2026-05-29 09:20:43 /api/work-entries ............................ ~ 0.11ms
+  2026-05-29 09:20:43 /api/work-entries ............................ ~ 0.05ms
+  2026-05-29 09:20:43 /api/work-entries ............................ ~ 0.04ms
+
+   INFO  Environment modified. Restarting server...  
+
+   INFO  Server running on [http://127.0.0.1:8000].  
+
+  Press Ctrl+C to stop the server
+
